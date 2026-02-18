@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>POLO NORTE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/login.css"
+</head>
+
+<body class="d-flex justify-content-center align-items-center" style="height: 100vh;">
+    <div class="card shadow p-4" style="max-width:400px; width:100%;">
+        <div class="text-center mb-4">
+            <img src="img/logo.png"
+                alt="" class="rouded-circule mb-3" style="width: 100px; height: 100px; border-radius: auto;">
+            <h3 class="fw-bold">Bem vindos</h3>
+            <p class="text-muted">Acesse sua conta </p>
+        </div>
+        <form action="home.html" method="get">
+            <div class="text-center text-bold mb-4">
+                <label for="usuario">Usuário</label>
+                <input type="text" class="form-control p-2" required placeholder="Digite seu usuário">
+            </div>
+            <div class="text-center text-bold mb-4">
+                <label for="senha">Senha</label>
+                <input type="password" class="form-control p-2" required placeholder="Digite sua senha">
+            </div>
+            <button class="btn btn-success w-100 p-2" type="submit" href="home.html">entrar</button>
+        </form>
+        <div class="text-center mt-3">
+            <a class="text-decoration-none" href="recuperar.html">Esqueceu sua senha</a>
+        </div>
+        <div class="text-center mt-3">
+            <a class="text-decoration-none" href="index.html">Não possui uma conta? Cadastrar</a>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
